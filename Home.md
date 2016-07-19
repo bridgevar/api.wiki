@@ -1,4 +1,4 @@
-Welcome to the Bridgevar API WIKI
+Welcome to the Bridgevar API WOOKIE
 
 to get all current bridges go to [http://api.bridgevar.tk/](http://api.bridgevar.tk/)
 
